@@ -1,0 +1,6 @@
+{
+  "name": "Dirassa DZ",
+  "description": "Algerian e-learning platform for primary school English curriculum (3AP, 4AP, 5AP) with native Arabic and French support, local Room database for full offline capability, rich gamification (XP, streaks, and local ranks), and diagnostic progress reports for educators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
